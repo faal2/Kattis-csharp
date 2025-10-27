@@ -1,0 +1,14 @@
+C:\Users\Fire\Desktop\KattisProblems\KattisSolution\obj\Debug\net9.0\KattisSolution.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Fire\Desktop\KattisProblems\KattisSolution\obj\Debug\net9.0\KattisSolution.AssemblyInfoInputs.cache
+C:\Users\Fire\Desktop\KattisProblems\KattisSolution\obj\Debug\net9.0\KattisSolution.AssemblyInfo.cs
+C:\Users\Fire\Desktop\KattisProblems\KattisSolution\obj\Debug\net9.0\KattisSolution.csproj.CoreCompileInputs.cache
+C:\Users\Fire\Desktop\KattisProblems\KattisSolution\bin\Debug\net9.0\KattisSolution.exe
+C:\Users\Fire\Desktop\KattisProblems\KattisSolution\bin\Debug\net9.0\KattisSolution.deps.json
+C:\Users\Fire\Desktop\KattisProblems\KattisSolution\bin\Debug\net9.0\KattisSolution.runtimeconfig.json
+C:\Users\Fire\Desktop\KattisProblems\KattisSolution\bin\Debug\net9.0\KattisSolution.dll
+C:\Users\Fire\Desktop\KattisProblems\KattisSolution\bin\Debug\net9.0\KattisSolution.pdb
+C:\Users\Fire\Desktop\KattisProblems\KattisSolution\obj\Debug\net9.0\KattisSolution.dll
+C:\Users\Fire\Desktop\KattisProblems\KattisSolution\obj\Debug\net9.0\refint\KattisSolution.dll
+C:\Users\Fire\Desktop\KattisProblems\KattisSolution\obj\Debug\net9.0\KattisSolution.pdb
+C:\Users\Fire\Desktop\KattisProblems\KattisSolution\obj\Debug\net9.0\KattisSolution.genruntimeconfig.cache
+C:\Users\Fire\Desktop\KattisProblems\KattisSolution\obj\Debug\net9.0\ref\KattisSolution.dll
